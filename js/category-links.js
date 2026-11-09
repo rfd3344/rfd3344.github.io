@@ -107,7 +107,7 @@ const categoryLinks = [
   {
     categoryTitle: 'Fun',
     links: [
-      { text: '爱壹帆', url: 'https://www.google.com/search?q=yfsp' },
+      { text: '酷播', url: 'https://www.kubb.tv/list' },
       { text: 'BiLiBiLi', url: 'https://www.bilibili.com' },
       { text: 'Youtube', url: 'https://www.youtube.com/' },
       { text: '虎牙直播', url: 'https://www.huya.com/g/wzry' },
