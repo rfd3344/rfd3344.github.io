@@ -20,7 +20,7 @@ const categoryLinks = [
       { text: 'Calculator', url: 'https://rfd3344.github.io/pages/calculator.html' },
       { text: 'Google', url: 'https://www.google.com/' },
       { text: 'ChatGPT', url: 'https://chat.openai.com' },
-      { text: 'Qwen', url: 'https://chat.qwen.ai/' },
+      { text: 'Claude', url: 'https://claude.ai/' },
       { text: 'AUD-CNY', url: 'https://share.google/xlYoiO4BStMaEFTGE' },
       { text: 'PayCalculator', url: 'https://paycalculator.com.au' },
       { text: 'YouGlish', url: 'https://youglish.com/' },
