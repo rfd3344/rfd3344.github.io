@@ -11,7 +11,6 @@ const categoryLinks = [
       { text: 'StaticPictures', url: 'https://rfd3344.vercel.app/static-pictures' },
       { text: 'GithubRepo', url: 'https://github.com/orgs/rfd3344org/repositories?q=sort%3Aname-asc' },
       { text: 'EditGitPage', url: 'https://github.com/rfd3344/rfd3344.github.io/edit/main/js/category-links.js' },
-
     ],
   },
   {
@@ -111,7 +110,7 @@ const categoryLinks = [
       { text: 'BiLiBiLi', url: 'https://www.bilibili.com' },
       { text: 'Youtube', url: 'https://www.youtube.com/' },
       { text: '虎牙直播', url: 'https://www.huya.com/g/wzry' },
-     
+
       { text: 'Diablo2', url: 'https://d2r.world/zh-TW/info/item/runewords' },
       { text: 'PC游戏下载', url: 'https://www.jidiyouxi.com/' },
       { text: 'Poki', url: 'https://poki.com/' },
@@ -120,7 +119,6 @@ const categoryLinks = [
       { text: 'DosGame', url: '  https://dos.zczc.cz/' },
       { text: 'BoardGame', url: ' https://game.hullqin.cn/' },
       { text: 'xi-you-ji', url: 'https://ctext.org/xiyouji/zhs' },
-     
 
     ],
   },
